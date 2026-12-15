@@ -1,0 +1,9 @@
+# Diário de abastecimentos de exemplo (tanque cheio a tanque cheio).
+# Edite com os seus dados: data, odômetro, litros, preço do litro, combustível.
+data,odometro_km,litros,preco_litro,combustivel
+2026-09-05,48200,38.5,5.89,gasolina
+2026-09-26,48612,34.2,5.99,gasolina
+2026-10-17,49005,33.8,6.09,gasolina
+2026-11-07,49420,35.1,5.79,gasolina
+2026-11-28,49803,32.4,5.69,gasolina
+2026-12-12,50190,33.0,5.99,gasolina
